@@ -21,20 +21,33 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          cache: "npm"
-
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build
-        run: npm run build
+      - name: Render page
+        run: |
+          mkdir -p out
+          python3 -c "
+          import json, pathlib, html
+          pkg = json.load(open('package.json'))
+          name = pkg['name']
+          readme = pathlib.Path('README.md').read_text(encoding='utf-8')
+          body = ''
+          lang = ''
+          for line in readme.splitlines():
+              if line.startswith('\`\`\`'):
+                  if lang: body += '</pre>'; lang = ''
+                  else: lang = line[3:] or 'text'; body += f'<pre><code>'
+              elif line.startswith('# '):
+                  body += f'<h1>{html.escape(line[2:])}</h1>'
+              elif line.startswith('## '):
+                  body += f'<h2>{html.escape(line[3:])}</h2>'
+              else:
+                  body += f'<p>{html.escape(line)}</p>'
+              body += '\n'
+          style='<style>body{font-family:system-ui;max-width:800px;margin:2rem auto;padding:0 1rem;line-height:1.6}pre{background:#f4f4f4;padding:.8rem;border-radius:6px;overflow-x:auto}</style>'
+          open('out/index.html','w',encoding='utf-8').write(f'<!DOCTYPE html><html lang=ro><head><meta charset=utf-8><title>{html.escape(name)}</title>{style}</head><body>{body}</body></html>')
+          "
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
