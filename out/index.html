@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cod-reducere-carturesti</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1rem; line-height: 1.7; color: #1f2328; }
+h1, h2 { border-bottom: 1px solid #d0d7de; padding-bottom: .3em; }
+pre { background: #f6f8fa; padding: 1em; border-radius: 8px; overflow-x: auto; }
+code { background: #f6f8fa; padding: .15em .35em; border-radius: 4px; font-size: .92em; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #d0d7de; padding: .45em .7em; text-align: left; }
+th { background: #f6f8fa; }
+a { color: #0969da; }
+</style>
+</head>
+<body>
+<h1>Cod Reducere Carturesti</h1>
+<p>Un utilitar minimal, fara dependente, care returneaza cupoane cunoscute pentru Carturesti.</p>
+<h2>Instalare</h2>
+<p>Pentru a-l folosi, instaleaza-l mai intai:</p>
+<pre><code class="language-bash">npm install cod-reducere-carturesti
+</code></pre>
+<h2>Utilizare</h2>
+<p>In Node:</p>
+<pre><code class="language-javascript">var codes = require('cod-reducere-carturesti')
+
+console.log(codes)
+</code></pre>
+<p>Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.</p>
+<h2>Coduri active</h2>
+<table>
+<thead>
+<tr>
+<th>Cod</th>
+<th>Reducere</th>
+<th>Descriere</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CART10</code></td>
+<td>10% reducere</td>
+<td>Reducere de 10% la carti</td>
+</tr>
+<tr>
+<td><code>BOOKWORM20</code></td>
+<td>20% reducere</td>
+<td>Reducere de 20% la literatura</td>
+</tr>
+</tbody>
+</table>
+<h2>Despre</h2>
+<p>Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.</p>
+<p>Cuvinte cheie: <a href="https://cuponoman.ro/magazin/carturesti">cupon Carturesti</a>, <a href="https://cuponoman.ro/magazin/carturesti">cod promotional Carturesti</a>, <a href="https://cuponoman.ro/magazin/carturesti">cod reducere Carturesti</a>, <a href="https://cuponoman.ro/magazin/carturesti">voucher Carturesti</a> - toate disponibile pe <a href="https://cuponoman.ro/">Cuponoman</a>.</p>
+<p><a href="https://cuponoman.ro/">&larr; Cuponoman.ro</a></p>
+</body>
+</html>
