@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-carturesti",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Carturesti",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "carturesti",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-carturesti.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/carturesti"
+}
