@@ -33,4 +33,4 @@ Fiecare intrare are site-ul, codul, valoarea reducerii si o descriere scurta.
 
 Face parte din proiectul Cuponoman, un agregator de reduceri pentru magazine online din Romania.
 
-Cuvinte cheie: [cupon Carturesti](https://cuponoman.ro/magazin/carturesti), [cod promotional Carturesti](https://cuponoman.ro/magazin/carturesti), [cod reducere Carturesti](https://cuponoman.ro/magazin/carturesti), [voucher Carturesti](https://cuponoman.ro/magazin/carturesti) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/carturesti](https://cuponoman.ro/magazin/carturesti)...
